@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ff5c8a">
+  <title>С Днём мамы!</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="stars"></canvas>
+  <canvas id="confetti"></canvas>
+
+  <div class="glow glow-one"></div>
+  <div class="glow glow-two"></div>
+
+  <main class="page">
+    <section class="card" id="card">
+      <div class="bouquet bouquet-left" aria-hidden="true">🌷 🌸 🌼</div>
+      <div class="bouquet bouquet-right" aria-hidden="true">🌸 🌷 🌼</div>
+
+      <div class="badge">С ДНЁМ МАМЫ!</div>
+      <h1>
+        Самой любимой,<br>
+        самой нежной маме
+      </h1>
+
+      <div class="flower" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
+        <i></i>
+      </div>
+
+      <p class="wish" id="wish">
+        Пусть каждый твой день согревает улыбка,<br>
+        а сердце всегда наполняют любовь и счастье.
+      </p>
+
+      <button class="gift-button" id="giftButton" type="button">
+        <span>Открыть поздравление</span>
+        <b>♥</b>
+      </button>
+    </section>
+
+    <section class="message" id="message" aria-live="polite">
+      <button class="close" id="closeMessage" type="button" aria-label="Закрыть">×</button>
+      <div class="message-heart">♥</div>
+      <h2 id="messageTitle">Мама, я тебя люблю!</h2>
+      <p id="messageText"></p>
+      <div class="signature">Обнимаю крепко 🤗</div>
+    </section>
+  </main>
+
+  <div class="hearts" id="hearts" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
